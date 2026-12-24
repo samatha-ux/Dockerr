@@ -1,0 +1,4 @@
+FROM almalinux:9
+ADD https://raw.githubusercontent.com/daws-92s/concepts/refs/heads/main/01-devops-overview.md /tmp
+#ADD sample-1.tat /tmp/
+CMD ["sleep", "120"]
