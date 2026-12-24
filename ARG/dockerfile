@@ -5,4 +5,4 @@ ARG course="docker" \
 ENV course=${course} \
     trainer=${trainer}
 RUN echo "Course is: ${course}, trainer is ${trainer}"
-CMD ["slepp","200"]
+CMD ["sleep", "200"]
